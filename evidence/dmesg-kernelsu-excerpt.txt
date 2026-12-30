@@ -1,0 +1,33 @@
+[  194.982320] KernelSU: welcome to KernelSU version 33355
+[  194.982335] KernelSU: shell is allowed at init!
+[  195.759284] KernelSU: [24406] install ksu fd: 4
+[  195.930409] KernelSU: ksu fd released
+[  196.185282] KernelSU: [24556] install ksu fd: 4
+[  196.185287] KernelSU: allow root for: 10030
+[  196.187910] KernelSU: ksu fd released
+[  196.280365] KernelSU: [24574] install ksu fd: 4
+[  196.280371] KernelSU: allow root for: 10030
+[  196.282569] KernelSU: ksu fd released
+[  227.133028] KernelSU: ksu fd released
+[  243.908684] KernelSU: ksu fd released
+... (5522 KernelSU log lines total; excerpt truncated) ...
+[  195.960293] KernelSU: install fd for manager: 10030
+[  195.960298] KernelSU: ksu fd installed: 6 for pid 24503
+[  196.185274] KernelSU: ksu fd installed: 4 for pid 24556
+[  196.185282] KernelSU: [24556] install ksu fd: 4
+[  196.185287] KernelSU: allow root for: 10030
+[  196.187910] KernelSU: ksu fd released
+[  196.280358] KernelSU: ksu fd installed: 4 for pid 24574
+[  196.280365] KernelSU: [24574] install ksu fd: 4
+[  196.280371] KernelSU: allow root for: 10030
+[  196.282569] KernelSU: ksu fd released
+[  227.094659] KernelSU: newfstatat su->ksud!
+[  227.094751] KernelSU: faccessat su->ksud!
+[  227.096829] KernelSU: sys_execve su found
+[  227.098949] KernelSU: ksu fd installed: 3 for pid 25100
+[  227.133028] KernelSU: ksu fd released
+[  243.879131] KernelSU: newfstatat su->ksud!
+[  243.879194] KernelSU: faccessat su->ksud!
+[  243.880304] KernelSU: sys_execve su found
+[  243.882707] KernelSU: ksu fd installed: 3 for pid 25289
+[  243.908684] KernelSU: ksu fd released

@@ -1,0 +1,16 @@
+[*] root script start uid=0 euid=0
+[*] seccomp=Seccomp:	0 Seccomp_filters:	0 
+[*] ksud=/data/local/tmp/ksud mod=kernelsu
+[*] ksud_file=-rwxr-xr-x 1 shell shell 7059592 2026-12-24 12:07 /data/local/tmp/ksud
+[*] uname=5.15.180-android13-8-00018-g9b2308ac0ad6-ab14563692
+[*] iomem cache: cached 10768 bytes
+[*] fixup: attempt 1
+1+0 records in
+1+0 records out
+1 bytes (1 B) copied, 0.001 s, 0.9 K/s
+[*] policyload before=0 after=2
+[*] policy fixup rc=0
+[*] late-load --kmi android13-5.15
+[*] late-load exit=0
+[*] temp su uid=0; watching kernelsu.ko
+[+] KernelSU module loaded

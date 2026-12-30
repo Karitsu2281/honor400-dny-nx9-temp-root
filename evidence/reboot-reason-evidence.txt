@@ -1,0 +1,13 @@
+Extracted from /proc/cmdline on the boot after the failed exploit attempts:
+
+normal_reset_type=AP_S_PANIC
+reboot_reason=AP_S_PANIC
+sreason=read-only
+reset_type=WARM
+userlock=locked
+bootfail.boot_detector_enabled=1
+bootfail.boot_recovery_enabled=1
+
+Interpretation: the previous reset was an Application Processor panic (AP_S_PANIC)
+followed by a warm reset, not a battery/thermal shutdown. This matches the abrupt
+USB disconnects observed during failed W1/W1b/multicast_route attempts.
